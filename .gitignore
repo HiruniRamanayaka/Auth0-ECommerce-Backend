@@ -1,2 +1,3 @@
 # Ignore environment config
-.env
+config.bat
+node_modules

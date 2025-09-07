@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "main",
+    "origin",
+    "recovery/pre-incident-main"
+  ],
+  "parent": {
+    "main": null,
+    "origin": "main",
+    "recovery/pre-incident-main": "main"
+  },
+  "order": [
+    "main",
+    "origin",
+    "recovery/pre-incident-main"
+  ]
+}
